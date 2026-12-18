@@ -1,0 +1,525 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-18T14:21:37+00:00",
+  "source": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+  "storage_policy": "directory_metadata_only_no_pdfs_or_summaries",
+  "total_cisa_matching": 224,
+  "total_output_records": 25,
+  "counts_by_status": {
+    "reachable_no_civic_links": 3,
+    "unreachable": 12,
+    "http_403": 4,
+    "verified": 5,
+    "http_406": 1
+  },
+  "counts_by_level": {
+    "County": 24,
+    "Federal": 1
+  },
+  "jurisdictions": [
+    {
+      "domain": "adaircoclerkky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Adair County Clerk",
+      "city": "Columbia",
+      "state": "KY",
+      "official_url": "https://adaircoclerkky.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "allencountykentucky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Allen County Fiscal Court",
+      "city": "Scottsville",
+      "state": "KY",
+      "official_url": "https://allencountykentucky.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "ballardcoclerkky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Ballard County Clerk",
+      "city": "Wickliffe",
+      "state": "KY",
+      "official_url": "https://ballardcoclerkky.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "barrencountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "BARREN OOUNTY JUDGE EXECUTIVE",
+      "city": "GLASGOW",
+      "state": "KY",
+      "official_url": "https://www.barrencounty.net/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "bathcoclerkky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Bath County Clerk",
+      "city": "Owingsville",
+      "state": "KY",
+      "official_url": "https://bathcoclerkky.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "boonecountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Boone County Fiscal Court",
+      "city": "Burlington",
+      "state": "KY",
+      "official_url": "https://boonecountyky.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "boydcountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Boyd County Fiscal Court",
+      "city": "Catlettsburg",
+      "state": "KY",
+      "official_url": "https://boydcountyky.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [
+        "civicplus"
+      ],
+      "civic_links": [
+        {
+          "label": "Agendas & Minutes",
+          "url": "https://boydcountyky.gov/240/Fiscal-Court-Minutes",
+          "portal": "official-site"
+        },
+        {
+          "label": "Fiscal Court Meeting",
+          "url": "https://boydcountyky.gov/CivicAlerts.aspx?AID=17",
+          "portal": "official-site"
+        },
+        {
+          "label": "County Ordinances",
+          "url": "https://boydcountyky.gov/239/County-Ordinances",
+          "portal": "official-site"
+        },
+        {
+          "label": "CivicPlus\u00ae",
+          "url": "https://connect.civicplus.com/referral",
+          "portal": "civicplus"
+        }
+      ],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "boylecountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Boyle County Fiscal Court",
+      "city": "DANVILLE",
+      "state": "KY",
+      "official_url": "https://boylecountyky.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [
+        "civicplus"
+      ],
+      "civic_links": [
+        {
+          "label": "County Ordinances",
+          "url": "https://codelibrary.amlegal.com/codes/boylecountyky/latest/overview",
+          "portal": "official-site"
+        },
+        {
+          "label": "Fiscal Court Meetings",
+          "url": "https://boylecountyky.gov/Calendar.aspx",
+          "portal": "official-site"
+        },
+        {
+          "label": "Fiscal Court Passes Ordinance 920.29",
+          "url": "https://boylecountyky.gov/CivicAlerts.aspx?AID=155",
+          "portal": "official-site"
+        },
+        {
+          "label": "Resolution on Moratorium on Data Centers",
+          "url": "https://boylecountyky.gov/CivicAlerts.aspx?AID=147",
+          "portal": "official-site"
+        },
+        {
+          "label": "Fiscal Court Special Called Meeting",
+          "url": "https://boylecountyky.gov/Calendar.aspx?EID=1119",
+          "portal": "official-site"
+        },
+        {
+          "label": "Fourth Tuesday Regular Fiscal Court Meeting",
+          "url": "https://boylecountyky.gov/Calendar.aspx?EID=1037",
+          "portal": "official-site"
+        },
+        {
+          "label": "CivicPlus\u00ae",
+          "url": "https://connect.civicplus.com/referral",
+          "portal": "civicplus"
+        }
+      ],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "breckinridgecountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Breckinridge County Sheriff Office",
+      "city": "Hardinsburg",
+      "state": "KY",
+      "official_url": "https://breckinridgecountyky.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "bullittcountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Bullitt County Fiscal Court",
+      "city": "Shepherdsville",
+      "state": "KY",
+      "official_url": "https://bullittcountyky.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "bullittky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Bullitt County Fiscal Court",
+      "city": "Shepherdsville",
+      "state": "KY",
+      "official_url": "https://bullittky.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    },
+    {
+      "domain": "butlercountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Butler County Fiscal Court",
+      "city": "Morgantown",
+      "state": "KY",
+      "official_url": "https://butlercountyky.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "caldwellky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Caldwell County Fiscal Court",
+      "city": "Princeton",
+      "state": "KY",
+      "official_url": "https://caldwellky.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "callkyso.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Calloway County Sheriff's Office - KY",
+      "city": "Murray",
+      "state": "KY",
+      "official_url": "https://callkyso.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "callowaycoclerkky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Calloway County Clerk",
+      "city": "Murray",
+      "state": "KY",
+      "official_url": "https://callowaycoclerkky.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "callowaycountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Calloway County Fiscal Court",
+      "city": "Murray",
+      "state": "KY",
+      "official_url": "https://callowaycountyky.gov/",
+      "status": "http_406",
+      "http_status": 406,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "campbellcountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Campbell County",
+      "city": "Newport",
+      "state": "KY",
+      "official_url": "https://www.campbellcountyky.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Meeting Center",
+          "url": "https://www.campbellcountyky.gov/government/meeting-center/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Code of Ordinances",
+          "url": "https://codelibrary.amlegal.com/codes/campbellcounty_ky/latest/overview",
+          "portal": "official-site"
+        },
+        {
+          "label": "Campbell County Meetings Calendar",
+          "url": "https://events.campbellcountyky.gov/default/Month?Meetings=on%7cCampbell+County+Fiscal+Court%7cCampbell+County+Mayors%7cCampbell+County+and+Municipal+Board+of+Adjustment%7cCampbell+County+Planning+ad+Zoning%7cNorthern+Kentucky+Solid+Waste+Management+Area",
+          "portal": "official-site"
+        },
+        {
+          "label": "Calendar",
+          "url": "https://events.campbellcountyky.gov/default/Month?Events=on&Events=Park&Events=Holidays&Events=Senior%20Center&Events=Solid%20Waste&Meetings=on&Meetings=Campbell%20County%20Fiscal%20Court&Meetings=Campbell%20County%20Mayors&Meetings=Campbell%20County%20and%20Municipal%20Board%20of%20Adjustment&Meetings=Campbell%20County%20Planning%20ad%20Zoning&Meetings=Northern%20Kentucky%20Solid%20Waste%20Management%20Area",
+          "portal": "official-site"
+        },
+        {
+          "label": "Fiscal Court Meeting (Alexandria)",
+          "url": "https://events.campbellcountyky.gov/default/detail/2027-01-06-0900-Fiscal-Court-Meeting-Alexandria2",
+          "portal": "official-site"
+        },
+        {
+          "label": "Planning & Zoning Meeting",
+          "url": "https://events.campbellcountyky.gov/default/detail/2027-01-12-1830-Planning-amp-Zoning-Meeting2",
+          "portal": "official-site"
+        },
+        {
+          "label": "Municipal Board of Adjustment Meeting",
+          "url": "https://events.campbellcountyky.gov/default/detail/2027-01-19-1830-Municipal-Board-of-Adjustment-Meeting2",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "carlislecounty.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Carlisle County",
+      "city": "BARDWELL",
+      "state": "KY",
+      "official_url": "https://carlislecounty.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "caseycountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Casey County Fiscal Court",
+      "city": "Liberty",
+      "state": "KY",
+      "official_url": "https://caseycountyky.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "caseycountysheriff.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Casey County Sheriff's Office",
+      "city": "Liberty",
+      "state": "KY",
+      "official_url": "https://caseycountysheriff.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "christiancountyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Christian County Government",
+      "city": "Hopkinsville",
+      "state": "KY",
+      "official_url": "https://christiancountyky.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Christian Co. Fiscal Court",
+          "url": "https://christiancountyky.gov/christian-co-fiscal-court",
+          "portal": "official-site"
+        },
+        {
+          "label": "History of Fiscal Court",
+          "url": "https://christiancountyky.gov/history-of-fiscal-court",
+          "portal": "official-site"
+        },
+        {
+          "label": "Resolutions & Ordinances",
+          "url": "https://christiancountyky.gov/resolutions-amp-ordinances",
+          "portal": "official-site"
+        },
+        {
+          "label": "2006-2023 Resolutions",
+          "url": "https://christiancountyky.gov/2006-2023-resolutions",
+          "portal": "official-site"
+        },
+        {
+          "label": "County Government",
+          "url": "https://christiancountyky.gov/christian-county-fiscal-court",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "clarkcoky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Clark County Kentucky",
+      "city": "Winchester",
+      "state": "KY",
+      "official_url": "https://clarkcoky.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "clarkcountyattyky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Office of Clark County Atty",
+      "city": "WINCHESTER",
+      "state": "KY",
+      "official_url": "https://clarkcountyattyky.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Ordinances",
+          "url": "https://clarkcountyattyky.gov/ordinances",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "claycoclerkky.gov",
+      "is_strict_gov": true,
+      "level": "County",
+      "domain_type": "County",
+      "organization": "Clay County Clerk",
+      "city": "Manchester",
+      "state": "KY",
+      "official_url": "https://claycoclerkky.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:34+00:00"
+    },
+    {
+      "domain": "pppo.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Energy",
+      "city": "Lexington",
+      "state": "KY",
+      "official_url": "https://pppo.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-18T14:21:33+00:00"
+    }
+  ]
+}
