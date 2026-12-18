@@ -1,0 +1,60 @@
+name: Update Verified .gov Jurisdictions
+
+on:
+  schedule:
+    - cron: "0 6 * * 0"
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "Optional 2-letter state code filter (blank = nationwide batch)"
+        required: false
+        default: ""
+      max_domains:
+        description: "Max .gov domains to HTTP-probe this run (0 = all matching)"
+        required: false
+        default: "200"
+
+permissions:
+  contents: write
+
+jobs:
+  discover-gov-domains:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12 (stdlib only — no pip installs)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run CISA .gov discovery & civic link probe
+        env:
+          STATE_FILTER: ${{ inputs.state }}
+          MAX_DOMAINS: ${{ inputs.max_domains || '200' }}
+        run: |
+          if [ -n "$STATE_FILTER" ]; then
+            python3 "Discover Gov Jurisdictions.py" \
+              --state "$STATE_FILTER" \
+              --max-domains "$MAX_DOMAINS" \
+              --output data/verified_jurisdictions.json
+          else
+            python3 "Discover Gov Jurisdictions.py" \
+              --max-domains "$MAX_DOMAINS" \
+              --output data/verified_jurisdictions.json
+          fi
+
+      - name: Commit updated directory JSON (metadata only)
+        run: |
+          git config user.name "civicplain-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/verified_jurisdictions.json
+          if git diff --cached --quiet; then
+            echo "No jurisdiction directory changes detected."
+          else
+            git commit -m "chore: refresh verified .gov jurisdiction directory"
+            git push
+          fi
