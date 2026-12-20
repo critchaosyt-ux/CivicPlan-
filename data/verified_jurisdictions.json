@@ -1,525 +1,4369 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T14:21:37+00:00",
+  "generated_at": "2026-12-20T06:27:57+00:00",
   "source": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
   "storage_policy": "directory_metadata_only_no_pdfs_or_summaries",
-  "total_cisa_matching": 224,
-  "total_output_records": 25,
+  "total_cisa_matching": 14195,
+  "total_output_records": 200,
   "counts_by_status": {
-    "reachable_no_civic_links": 3,
-    "unreachable": 12,
-    "http_403": 4,
-    "verified": 5,
-    "http_406": 1
+    "verified": 73,
+    "reachable_no_civic_links": 56,
+    "unreachable": 49,
+    "http_403": 19,
+    "http_406": 1,
+    "http_404": 2
   },
   "counts_by_level": {
-    "County": 24,
-    "Federal": 1
+    "Federal": 200
   },
   "jurisdictions": [
     {
-      "domain": "adaircoclerkky.gov",
+      "domain": "denali.gov",
       "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Adair County Clerk",
-      "city": "Columbia",
-      "state": "KY",
-      "official_url": "https://adaircoclerkky.gov/",
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Denali Commission",
+      "city": "Anchorage",
+      "state": "AK",
+      "official_url": "https://denali.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Denali Commission Act of 1998",
+          "url": "https://denali.gov/about/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Denali Commission Lapse Plan",
+          "url": "https://denali.gov/denali-commission-lapse-plan/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Congressional Budget Justifications",
+          "url": "https://denali.gov/finance/congressional-budget-justifications/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Commissioner Meeting Minutes",
+          "url": "https://denali.gov/commissioner-meeting-minutes/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Denali Commission Strategic Plan FY2023-2027",
+          "url": "https://02e11d.a2cdn1.secureserver.net/wp-content/uploads/2024/04/FY23-27StrategicPlanFINAL_v21.pdf",
+          "portal": "official-site"
+        },
+        {
+          "label": "Commission Meeting - October 26, 2026",
+          "url": "https://denali.gov/commission-meeting-october-26-2026/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Commission Meeting July 21, 2026",
+          "url": "https://denali.gov/commission-meeting-july-21-2026/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Denali Commission and U.S. Navy Launch First-of-its-Kind Arctic Infrastructure Partnership in Alaska",
+          "url": "https://denali.gov/denali-commission-and-u-s-navy-launch-first-of-its-kind-arctic-infrastructure-partnership-in-alaska/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:21+00:00"
+    },
+    {
+      "domain": "nasa.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "National Aeronautics and Space Administration",
+      "city": "Huntsville",
+      "state": "AL",
+      "official_url": "https://www.nasa.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "15 min read Agenda diaria de la misi\u00f3n a la Luna de Artemis II de la NASA article 9 months ago",
+          "url": "https://www.nasa.gov/es/agenda-diaria-de-la-mision-a-la-luna-de-artemis-ii-de-la-nasa/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget & Annual Reports",
+          "url": "https://www.nasa.gov/budgets-plans-and-reports/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Agency Financial Reports",
+          "url": "https://www.nasa.gov/organizations/budget-annual-reports/agency-financial-reports/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:21+00:00"
+    },
+    {
+      "domain": "usgeo.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "National Aeronautics and Space Administration",
+      "city": "Huntsville",
+      "state": "AL",
+      "official_url": "https://usgeo.gov/",
       "status": "reachable_no_civic_links",
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
+      "verified_at": "2026-12-20T06:27:21+00:00"
     },
     {
-      "domain": "allencountykentucky.gov",
+      "domain": "ecr.gov",
       "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Allen County Fiscal Court",
-      "city": "Scottsville",
-      "state": "KY",
-      "official_url": "https://allencountykentucky.gov/",
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Morris K. Udall and Stewart L. Udall Foundation",
+      "city": "Tucson",
+      "state": "AZ",
+      "official_url": "https://ecr.gov/",
       "status": "unreachable",
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
+      "verified_at": "2026-12-20T06:27:21+00:00"
     },
     {
-      "domain": "ballardcoclerkky.gov",
+      "domain": "udall.gov",
       "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Ballard County Clerk",
-      "city": "Wickliffe",
-      "state": "KY",
-      "official_url": "https://ballardcoclerkky.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
-    },
-    {
-      "domain": "barrencountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "BARREN OOUNTY JUDGE EXECUTIVE",
-      "city": "GLASGOW",
-      "state": "KY",
-      "official_url": "https://www.barrencounty.net/",
-      "status": "reachable_no_civic_links",
-      "http_status": 200,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
-    },
-    {
-      "domain": "bathcoclerkky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Bath County Clerk",
-      "city": "Owingsville",
-      "state": "KY",
-      "official_url": "https://bathcoclerkky.gov/",
-      "status": "http_403",
-      "http_status": 403,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
-    },
-    {
-      "domain": "boonecountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Boone County Fiscal Court",
-      "city": "Burlington",
-      "state": "KY",
-      "official_url": "https://boonecountyky.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
-    },
-    {
-      "domain": "boydcountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Boyd County Fiscal Court",
-      "city": "Catlettsburg",
-      "state": "KY",
-      "official_url": "https://boydcountyky.gov/",
-      "status": "verified",
-      "http_status": 200,
-      "portals_detected": [
-        "civicplus"
-      ],
-      "civic_links": [
-        {
-          "label": "Agendas & Minutes",
-          "url": "https://boydcountyky.gov/240/Fiscal-Court-Minutes",
-          "portal": "official-site"
-        },
-        {
-          "label": "Fiscal Court Meeting",
-          "url": "https://boydcountyky.gov/CivicAlerts.aspx?AID=17",
-          "portal": "official-site"
-        },
-        {
-          "label": "County Ordinances",
-          "url": "https://boydcountyky.gov/239/County-Ordinances",
-          "portal": "official-site"
-        },
-        {
-          "label": "CivicPlus\u00ae",
-          "url": "https://connect.civicplus.com/referral",
-          "portal": "civicplus"
-        }
-      ],
-      "verified_at": "2026-12-18T14:21:33+00:00"
-    },
-    {
-      "domain": "boylecountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Boyle County Fiscal Court",
-      "city": "DANVILLE",
-      "state": "KY",
-      "official_url": "https://boylecountyky.gov/",
-      "status": "verified",
-      "http_status": 200,
-      "portals_detected": [
-        "civicplus"
-      ],
-      "civic_links": [
-        {
-          "label": "County Ordinances",
-          "url": "https://codelibrary.amlegal.com/codes/boylecountyky/latest/overview",
-          "portal": "official-site"
-        },
-        {
-          "label": "Fiscal Court Meetings",
-          "url": "https://boylecountyky.gov/Calendar.aspx",
-          "portal": "official-site"
-        },
-        {
-          "label": "Fiscal Court Passes Ordinance 920.29",
-          "url": "https://boylecountyky.gov/CivicAlerts.aspx?AID=155",
-          "portal": "official-site"
-        },
-        {
-          "label": "Resolution on Moratorium on Data Centers",
-          "url": "https://boylecountyky.gov/CivicAlerts.aspx?AID=147",
-          "portal": "official-site"
-        },
-        {
-          "label": "Fiscal Court Special Called Meeting",
-          "url": "https://boylecountyky.gov/Calendar.aspx?EID=1119",
-          "portal": "official-site"
-        },
-        {
-          "label": "Fourth Tuesday Regular Fiscal Court Meeting",
-          "url": "https://boylecountyky.gov/Calendar.aspx?EID=1037",
-          "portal": "official-site"
-        },
-        {
-          "label": "CivicPlus\u00ae",
-          "url": "https://connect.civicplus.com/referral",
-          "portal": "civicplus"
-        }
-      ],
-      "verified_at": "2026-12-18T14:21:33+00:00"
-    },
-    {
-      "domain": "breckinridgecountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Breckinridge County Sheriff Office",
-      "city": "Hardinsburg",
-      "state": "KY",
-      "official_url": "https://breckinridgecountyky.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
-    },
-    {
-      "domain": "bullittcountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Bullitt County Fiscal Court",
-      "city": "Shepherdsville",
-      "state": "KY",
-      "official_url": "https://bullittcountyky.gov/",
-      "status": "http_403",
-      "http_status": 403,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
-    },
-    {
-      "domain": "bullittky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Bullitt County Fiscal Court",
-      "city": "Shepherdsville",
-      "state": "KY",
-      "official_url": "https://bullittky.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
-    },
-    {
-      "domain": "butlercountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Butler County Fiscal Court",
-      "city": "Morgantown",
-      "state": "KY",
-      "official_url": "https://butlercountyky.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "caldwellky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Caldwell County Fiscal Court",
-      "city": "Princeton",
-      "state": "KY",
-      "official_url": "https://caldwellky.gov/",
-      "status": "reachable_no_civic_links",
-      "http_status": 200,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "callkyso.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Calloway County Sheriff's Office - KY",
-      "city": "Murray",
-      "state": "KY",
-      "official_url": "https://callkyso.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "callowaycoclerkky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Calloway County Clerk",
-      "city": "Murray",
-      "state": "KY",
-      "official_url": "https://callowaycoclerkky.gov/",
-      "status": "http_403",
-      "http_status": 403,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "callowaycountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Calloway County Fiscal Court",
-      "city": "Murray",
-      "state": "KY",
-      "official_url": "https://callowaycountyky.gov/",
-      "status": "http_406",
-      "http_status": 406,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "campbellcountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Campbell County",
-      "city": "Newport",
-      "state": "KY",
-      "official_url": "https://www.campbellcountyky.gov/",
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Morris K. Udall and Stewart L. Udall Foundation",
+      "city": "Tucson",
+      "state": "AZ",
+      "official_url": "https://udall.gov/",
       "status": "verified",
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "Meeting Center",
-          "url": "https://www.campbellcountyky.gov/government/meeting-center/",
-          "portal": "official-site"
-        },
-        {
-          "label": "Code of Ordinances",
-          "url": "https://codelibrary.amlegal.com/codes/campbellcounty_ky/latest/overview",
-          "portal": "official-site"
-        },
-        {
-          "label": "Campbell County Meetings Calendar",
-          "url": "https://events.campbellcountyky.gov/default/Month?Meetings=on%7cCampbell+County+Fiscal+Court%7cCampbell+County+Mayors%7cCampbell+County+and+Municipal+Board+of+Adjustment%7cCampbell+County+Planning+ad+Zoning%7cNorthern+Kentucky+Solid+Waste+Management+Area",
-          "portal": "official-site"
-        },
-        {
-          "label": "Calendar",
-          "url": "https://events.campbellcountyky.gov/default/Month?Events=on&Events=Park&Events=Holidays&Events=Senior%20Center&Events=Solid%20Waste&Meetings=on&Meetings=Campbell%20County%20Fiscal%20Court&Meetings=Campbell%20County%20Mayors&Meetings=Campbell%20County%20and%20Municipal%20Board%20of%20Adjustment&Meetings=Campbell%20County%20Planning%20ad%20Zoning&Meetings=Northern%20Kentucky%20Solid%20Waste%20Management%20Area",
-          "portal": "official-site"
-        },
-        {
-          "label": "Fiscal Court Meeting (Alexandria)",
-          "url": "https://events.campbellcountyky.gov/default/detail/2027-01-06-0900-Fiscal-Court-Meeting-Alexandria2",
-          "portal": "official-site"
-        },
-        {
-          "label": "Planning & Zoning Meeting",
-          "url": "https://events.campbellcountyky.gov/default/detail/2027-01-12-1830-Planning-amp-Zoning-Meeting2",
-          "portal": "official-site"
-        },
-        {
-          "label": "Municipal Board of Adjustment Meeting",
-          "url": "https://events.campbellcountyky.gov/default/detail/2027-01-19-1830-Municipal-Board-of-Adjustment-Meeting2",
+          "label": "John S. McCain III National Center for Environmental Conflict Resolution Providing impartial collabo",
+          "url": "https://udall.gov/OurPrograms/Institute/Institute",
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-18T14:21:34+00:00"
+      "verified_at": "2026-12-20T06:27:21+00:00"
     },
     {
-      "domain": "carlislecounty.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Carlisle County",
-      "city": "BARDWELL",
-      "state": "KY",
-      "official_url": "https://carlislecounty.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "caseycountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Casey County Fiscal Court",
-      "city": "Liberty",
-      "state": "KY",
-      "official_url": "https://caseycountyky.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "caseycountysheriff.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Casey County Sheriff's Office",
-      "city": "Liberty",
-      "state": "KY",
-      "official_url": "https://caseycountysheriff.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "christiancountyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Christian County Government",
-      "city": "Hopkinsville",
-      "state": "KY",
-      "official_url": "https://christiancountyky.gov/",
-      "status": "verified",
-      "http_status": 200,
-      "portals_detected": [],
-      "civic_links": [
-        {
-          "label": "Christian Co. Fiscal Court",
-          "url": "https://christiancountyky.gov/christian-co-fiscal-court",
-          "portal": "official-site"
-        },
-        {
-          "label": "History of Fiscal Court",
-          "url": "https://christiancountyky.gov/history-of-fiscal-court",
-          "portal": "official-site"
-        },
-        {
-          "label": "Resolutions & Ordinances",
-          "url": "https://christiancountyky.gov/resolutions-amp-ordinances",
-          "portal": "official-site"
-        },
-        {
-          "label": "2006-2023 Resolutions",
-          "url": "https://christiancountyky.gov/2006-2023-resolutions",
-          "portal": "official-site"
-        },
-        {
-          "label": "County Government",
-          "url": "https://christiancountyky.gov/christian-county-fiscal-court",
-          "portal": "official-site"
-        }
-      ],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "clarkcoky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Clark County Kentucky",
-      "city": "Winchester",
-      "state": "KY",
-      "official_url": "https://clarkcoky.gov/",
-      "status": "unreachable",
-      "http_status": null,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "clarkcountyattyky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Office of Clark County Atty",
-      "city": "WINCHESTER",
-      "state": "KY",
-      "official_url": "https://clarkcountyattyky.gov/",
-      "status": "verified",
-      "http_status": 200,
-      "portals_detected": [],
-      "civic_links": [
-        {
-          "label": "Ordinances",
-          "url": "https://clarkcountyattyky.gov/ordinances",
-          "portal": "official-site"
-        }
-      ],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "claycoclerkky.gov",
-      "is_strict_gov": true,
-      "level": "County",
-      "domain_type": "County",
-      "organization": "Clay County Clerk",
-      "city": "Manchester",
-      "state": "KY",
-      "official_url": "https://claycoclerkky.gov/",
-      "status": "http_403",
-      "http_status": 403,
-      "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-18T14:21:34+00:00"
-    },
-    {
-      "domain": "pppo.gov",
+      "domain": "lbl.gov",
       "is_strict_gov": true,
       "level": "Federal",
       "domain_type": "Federal - Executive",
       "organization": "Department of Energy",
-      "city": "Lexington",
-      "state": "KY",
-      "official_url": "https://pppo.gov/",
+      "city": "Berkeley",
+      "state": "CA",
+      "official_url": "https://lbl.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:21+00:00"
+    },
+    {
+      "domain": "llnl.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Energy",
+      "city": "Livermore",
+      "state": "CA",
+      "official_url": "https://www.llnl.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:21+00:00"
+    },
+    {
+      "domain": "nersc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Energy",
+      "city": "Berkeley",
+      "state": "CA",
+      "official_url": "https://www.nersc.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "NUG Annual Meeting",
+          "url": "https://www.nersc.gov/users/nersc-user-group/nug-annual-meetings",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:21+00:00"
+    },
+    {
+      "domain": "piedrasblancas.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Sacramento",
+      "state": "CA",
+      "official_url": "https://piedrasblancas.gov/",
       "status": "unreachable",
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-18T14:21:33+00:00"
+      "verified_at": "2026-12-20T06:27:21+00:00"
+    },
+    {
+      "domain": "presidio.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Presidio Trust",
+      "city": "San Francisco",
+      "state": "CA",
+      "official_url": "https://presidio.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Meetings & Conferences",
+          "url": "https://presidio.gov/plan-an-event/meetings-and-conferences/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:21+00:00"
+    },
+    {
+      "domain": "presidiocommercial.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Presidio Trust",
+      "city": "San Francisco",
+      "state": "CA",
+      "official_url": "https://presidio.gov/lease-an-office",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Meetings & Conferences",
+          "url": "https://presidio.gov/plan-an-event/meetings-and-conferences/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:21+00:00"
+    },
+    {
+      "domain": "presidiotrust.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Presidio Trust",
+      "city": "San Francisco",
+      "state": "CA",
+      "official_url": "https://presidio.gov/about/presidio-trust",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Meeting Minutes",
+          "url": "https://presidio.gov/about/presidio-trust/documents/board-meeting-minutes/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulations",
+          "url": "https://presidio.gov/about/presidio-trust/documents/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Meetings & Conferences",
+          "url": "https://presidio.gov/plan-an-event/meetings-and-conferences/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:21+00:00"
+    },
+    {
+      "domain": "presidiotunneltops.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Presidio Trust",
+      "city": "San Francisco",
+      "state": "CA",
+      "official_url": "https://presidio.gov/explore/attractions/presidio-tunnel-tops",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Meetings & Conferences",
+          "url": "https://presidio.gov/plan-an-event/meetings-and-conferences/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "bor.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Denver",
+      "state": "CO",
+      "official_url": "https://bor.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "cupcao.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Denver",
+      "state": "CO",
+      "official_url": "https://cupcao.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "driveelectric.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Energy",
+      "city": "Golden",
+      "state": "CO",
+      "official_url": "https://driveelectric.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "lcrmscp.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Denver",
+      "state": "CO",
+      "official_url": "https://lcrmscp.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "mitigationcommission.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Denver",
+      "state": "CO",
+      "official_url": "https://mitigationcommission.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Public Notices",
+          "url": "https://mitigationcommission.gov/news.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Mitigation Commission meeting",
+          "url": "https://gcc02.safelinks.protection.outlook.com/ap/t-59584e83/?url=https%3A%2F%2Fteams.microsoft.com%2Fl%2Fmeetup-join%2F19%253ameeting_ZjI3NzYzMDUtMTM1Mi00ODRmLThkOWUtNWMwNzZkODY0ZjFh%2540thread.v2%2F0%3Fcontext%3D%257b%2522Tid%2522%253a%25220693b5ba-4b18-4d7b-9341-f32f400a5494%2522%252c%2522Oid%2522%253a%25226bfbf29b-a0dd-4375-a3d9-bef8f22e57ef%2522%257d&data=05%7C02%7Cmmills%40usbr.gov%7C95beecce68764a47035108ddcba4e212%7C0693b5ba4b184d7b9341f32f400a5494%7C0%7C0%7C638890631207908299%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=xGB1NOSzcaaIgAsUKq30F4uhAdA0KALincSkISpIngk%3D&reserved=0",
+          "portal": "official-site"
+        },
+        {
+          "label": "agenda.",
+          "url": "https://mitigationcommission.gov/news/mtg_agenda.html",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "nlr.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Energy",
+      "city": "Golden",
+      "state": "CO",
+      "official_url": "https://www.nlr.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "nrelhub.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Energy",
+      "city": "Golden",
+      "state": "CO",
+      "official_url": "https://nrelhub.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "salmonrecovery.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Denver",
+      "state": "CO",
+      "official_url": "https://salmonrecovery.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "usbr.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Denver",
+      "state": "CO",
+      "official_url": "https://usbr.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "wapa.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Energy",
+      "city": "Lakewood",
+      "state": "CO",
+      "official_url": "https://www.wapa.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Budget Allocation",
+          "url": "https://www.wapa.gov/about-wapa/the-source/budget-allocation/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Legislation/Regulations",
+          "url": "https://www.wapa.gov/power-marketing/legislation-regulations/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "18f.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://18f.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "250.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://250.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "400yaahc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.400yaahc.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "911.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Transportation",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.911.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Legislation & Policy",
+          "url": "https://www.911.gov/issues/legislation-and-policy",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulations",
+          "url": "https://www.transportation.gov/regulations",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "abd.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://abd.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:22+00:00"
+    },
+    {
+      "domain": "abilityone.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "United States AbilityOne Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://abilityone.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:23+00:00"
+    },
+    {
+      "domain": "accedeainternet.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Federal Communications Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://accedeainternet.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:23+00:00"
+    },
+    {
+      "domain": "access-board.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Access Board",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://access-board.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:23+00:00"
+    },
+    {
+      "domain": "acf.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://acf.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 202,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:23+00:00"
+    },
+    {
+      "domain": "achp.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Advisory Council on Historic Preservation",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://achp.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:23+00:00"
+    },
+    {
+      "domain": "acl.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://acl.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "RAISE Family Caregiving Advisory Council",
+          "url": "https://acl.gov/programs/support-caregivers/raise-family-caregiving-advisory-council",
+          "portal": "official-site"
+        },
+        {
+          "label": "Elder Justice Coordinating Council",
+          "url": "https://acl.gov/programs/elder-justice/elder-justice-coordinating-council-ejcc",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget",
+          "url": "https://acl.gov/about-acl/budget",
+          "portal": "official-site"
+        },
+        {
+          "label": "Policy and Regulations",
+          "url": "https://acl.gov/about-acl/policy-and-regulations",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:23+00:00"
+    },
+    {
+      "domain": "acquisition.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "DC",
+      "state": "DC",
+      "official_url": "https://www.acquisition.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Regulations",
+          "url": "https://www.acquisition.gov/content/regulations",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulations Search",
+          "url": "https://www.acquisition.gov/search/advanced?keys=&page=0&sort_by=search_api_relevance&sort_order=DESC&type%5Bfar_dita%5D=far_dita",
+          "portal": "official-site"
+        },
+        {
+          "label": "Acquisition Regulation Comparator (ARC)",
+          "url": "https://www.acquisition.gov/arc",
+          "portal": "official-site"
+        },
+        {
+          "label": "CAAC",
+          "url": "https://www.acquisition.gov/content/civilian-agency-acquisition-council-caac",
+          "portal": "official-site"
+        },
+        {
+          "label": "FAR Council",
+          "url": "https://www.acquisition.gov/far-council",
+          "portal": "official-site"
+        },
+        {
+          "label": "Sign up for FAR News",
+          "url": "https://www.gsa.gov/policy-regulations/policy/acquisition-policy/office-of-acquisition-policy/governmentwide-acq-policy/regulatory-secretariat-division#farnews",
+          "portal": "official-site"
+        },
+        {
+          "label": "Performance reports",
+          "url": "https://www.gsa.gov/reference/reports/budget-performance",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:23+00:00"
+    },
+    {
+      "domain": "acquisitiongateway.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://acquisitiongateway.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:24+00:00"
+    },
+    {
+      "domain": "acus.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Administrative Conference of the United States",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://acus.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:24+00:00"
+    },
+    {
+      "domain": "ada.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Justice",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.ada.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Law, Regulations & Standards Law & Regulations",
+          "url": "https://www.ada.gov/law-and-regs/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulations Regulations",
+          "url": "https://www.ada.gov/law-and-regs/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Title II Regulations Title II Regulations",
+          "url": "https://www.ada.gov/law-and-regs/regulations/title-ii-2010-regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Title III Regulations Title III Regulations",
+          "url": "https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget and performance",
+          "url": "https://www.justice.gov/doj/budget-and-performance",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:24+00:00"
+    },
+    {
+      "domain": "adams.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Adams Memorial Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://adams.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:24+00:00"
+    },
+    {
+      "domain": "adf.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "United States African Development Foundation",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://adf.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:24+00:00"
+    },
+    {
+      "domain": "adlnet.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Defense",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://adlnet.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:24+00:00"
+    },
+    {
+      "domain": "adr.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Federal Mediation and Conciliation Service",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://adr.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:31+00:00"
+    },
+    {
+      "domain": "afadvantage.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://afadvantage.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "aff.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Agriculture",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://aff.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "afrh.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Armed Forces Retirement Home",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://afrh.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "africanamericanhistorymonth.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Library of Congress",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.blackhistorymonth.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "aftac.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Defense",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://aftac.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "ag.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Agriculture",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://ag.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "aging.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://aging.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "agingstats.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://agingstats.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "ai.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.si.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "aicenter.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Commerce",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://sicenter.gov/access?next=%2F",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:32+00:00"
+    },
+    {
+      "domain": "aids.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.hiv.gov:443/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Nov 30, 2026Meeting Summary: October Office of AIDS Research Advisory Council meeting",
+          "url": "https://www.hiv.gov:443/blog/meeting-summary-october-office-of-aids-research-advisory-council-meeting",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:33+00:00"
+    },
+    {
+      "domain": "aiexports.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Commerce",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://siexports.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:33+00:00"
+    },
+    {
+      "domain": "airknowledge.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Environmental Protection Agency",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://airknowledge.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:33+00:00"
+    },
+    {
+      "domain": "airnow.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Environmental Protection Agency",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://airnow.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:33+00:00"
+    },
+    {
+      "domain": "aiworkforcehub.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Labor",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://siworkforcehub.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:33+00:00"
+    },
+    {
+      "domain": "alertaenlinea.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Federal Trade Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://alertaenlinea.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "alien.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/aliens/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "aliens.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/aliens/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "altusandc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Defense",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://altusandc.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "ama.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Agriculture",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://ama.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "amberalert.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Justice",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://amberalert.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "america.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of State",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://america.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "americabydesign.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://americabydesign.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "americanmemory.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Library of Congress",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://americanmemory.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "americaslibrary.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Library of Congress",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://americaslibrary.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:34+00:00"
+    },
+    {
+      "domain": "americorps.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Corporation for National and Community Service",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://americorps.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:35+00:00"
+    },
+    {
+      "domain": "americorpsoig.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Corporation for National and Community Service",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://americorpsoig.gov/",
+      "status": "http_406",
+      "http_status": 406,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:35+00:00"
+    },
+    {
+      "domain": "amtrakoig.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "National Railroad Passenger Corporation, Office of Inspector General",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://amtrakoig.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "View Report",
+          "url": "https://amtrakoig.gov/news/investigations-press-release/amtrak-oig-investigation-leads-72-million-civil-resolution-30th",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:35+00:00"
+    },
+    {
+      "domain": "aoa.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://acl.gov/about-acl/administration-aging",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "RAISE Family Caregiving Advisory Council",
+          "url": "https://acl.gov/programs/support-caregivers/raise-family-caregiving-advisory-council",
+          "portal": "official-site"
+        },
+        {
+          "label": "Elder Justice Coordinating Council",
+          "url": "https://acl.gov/programs/elder-justice/elder-justice-coordinating-council-ejcc",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget",
+          "url": "https://acl.gov/about-acl/budget",
+          "portal": "official-site"
+        },
+        {
+          "label": "Policy and Regulations",
+          "url": "https://acl.gov/about-acl/policy-and-regulations",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:35+00:00"
+    },
+    {
+      "domain": "aoc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Architect of the Capitol",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.aoc.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:35+00:00"
+    },
+    {
+      "domain": "aocoig.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Architect of the Capitol, Office of Inspector General",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.aocoig.gov:443/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Council of the Inspectors General on Integrity and Efficiency",
+          "url": "https://www.ignet.gov/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:35+00:00"
+    },
+    {
+      "domain": "ap.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Commerce",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.bis.gov/about-bis/bis-leadership-and-offices/nfpc/additional-protocol",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Regulations",
+          "url": "https://www.bis.gov/about-bis",
+          "portal": "official-site"
+        },
+        {
+          "label": "Additional Protocol Regulations",
+          "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-D",
+          "portal": "official-site"
+        },
+        {
+          "label": "Export Administration Regulations (EAR)",
+          "url": "https://www.bis.gov/regulations/ear",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chemical Weapons Convention Regulations (CWCR)",
+          "url": "https://www.bis.gov/regulations/cwc",
+          "portal": "official-site"
+        },
+        {
+          "label": "Federal Register Notices",
+          "url": "https://www.bis.gov/regulations/federal-register-notices",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:35+00:00"
+    },
+    {
+      "domain": "app.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/app/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:36+00:00"
+    },
+    {
+      "domain": "applicationmanager.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Office of Personnel Management",
+      "city": "Washington, DC",
+      "state": "DC",
+      "official_url": "https://applicationmanager.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:36+00:00"
+    },
+    {
+      "domain": "apprenticeship.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Labor",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.apprenticeship.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Legislation, Regulations, and Guidance",
+          "url": "https://www.apprenticeship.gov/about-us/legislation-regulations-guidance",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:36+00:00"
+    },
+    {
+      "domain": "apprenticeships.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Labor",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.apprenticeship.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Legislation, Regulations, and Guidance",
+          "url": "https://www.apprenticeship.gov/about-us/legislation-regulations-guidance",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:36+00:00"
+    },
+    {
+      "domain": "arc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Appalachian Regional Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://arc.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Appalachian Regional Commission",
+          "url": "https://arc.gov",
+          "portal": "official-site"
+        },
+        {
+          "label": "About ARC",
+          "url": "https://www.arc.gov/about-the-appalachian-regional-commission/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget, Performance and Policy",
+          "url": "https://arc.gov/budget-performance-and-policy/",
+          "portal": "official-site"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/appalachian-regional-commission",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:36+00:00"
+    },
+    {
+      "domain": "arcade.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/arcade/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:36+00:00"
+    },
+    {
+      "domain": "arcades.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/arcade/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:36+00:00"
+    },
+    {
+      "domain": "arpa-h.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://arpa-h.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Budget & Appropriations",
+          "url": "https://arpa-h.gov/about/budget",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:36+00:00"
+    },
+    {
+      "domain": "arpah.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://arpa-h.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Budget & Appropriations",
+          "url": "https://arpa-h.gov/about/budget",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:36+00:00"
+    },
+    {
+      "domain": "arts.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "National Endowment for the Arts",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.arts.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "National Council on the Arts",
+          "url": "https://www.arts.gov/about/leadership-staff/national-council-arts",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:37+00:00"
+    },
+    {
+      "domain": "asap.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://caia.treasury.gov/as/authorization.oauth2?scope=openid&response_type=code&redirect_uri=https%3A%2F%2Fwww.asap.gov%2FASAPGov%2Foidc-callback&state=zIWGy3-FBrdetzpkbqwd9AkdUWg6L6h47CK56V97Zeg&code_challenge_method=S256&client_id=cd4a049e-a956-4c7b-a73a-dc84bf559a95&code_challenge=716_mP7nNfyhb-BjsGQlqYtiEp8CGngG95CPUwMhVTo",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:37+00:00"
+    },
+    {
+      "domain": "asc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Appraisal Subcommittee of the Federal Financial Institutions Examination Council",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://asc.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Meetings & Events",
+          "url": "https://asc.gov/about/meetings",
+          "portal": "official-site"
+        },
+        {
+          "label": "ASC Open Session Meeting - November 18th, 2026",
+          "url": "https://asc.gov/node/832609",
+          "portal": "official-site"
+        },
+        {
+          "label": "https://www.zoomgov.com/meeting/register/hrcPuJmBTaix2Oe6caRVXw",
+          "url": "https://www.zoomgov.com/meeting/register/hrcPuJmBTaix2Oe6caRVXw",
+          "portal": "official-site"
+        },
+        {
+          "label": "How to attend or address ASC at a meeting",
+          "url": "https://www.asc.gov/about/meetings",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:37+00:00"
+    },
+    {
+      "domain": "asianpacificheritage.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Library of Congress",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://asianpacificheritage.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:38+00:00"
+    },
+    {
+      "domain": "aspr.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://aspr.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:38+00:00"
+    },
+    {
+      "domain": "assistantdemocraticleader.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "United States House of Representatives",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://assistantdemocraticleader.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:38+00:00"
+    },
+    {
+      "domain": "atf.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Justice",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://atf.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:38+00:00"
+    },
+    {
+      "domain": "ayudaconmibanco.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.helpwithmybank.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:38+00:00"
+    },
+    {
+      "domain": "bankanswers.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.helpwithmybank.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:39+00:00"
+    },
+    {
+      "domain": "bankcustomer.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.helpwithmybank.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:39+00:00"
+    },
+    {
+      "domain": "bankcustomerassistance.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.helpwithmybank.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:39+00:00"
+    },
+    {
+      "domain": "bankhelp.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.helpwithmybank.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:39+00:00"
+    },
+    {
+      "domain": "banknet.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.banknet.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:39+00:00"
+    },
+    {
+      "domain": "bankruptcy.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Judicial",
+      "organization": "Administrative Office of the United States Courts",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://bankruptcy.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:39+00:00"
+    },
+    {
+      "domain": "bats.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Justice",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://live.bats.gov/BATS/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:39+00:00"
+    },
+    {
+      "domain": "bbg.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "United States Agency for Global Media",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.usagm.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Oversight and Legislation",
+          "url": "https://www.usagm.gov/who-we-are/oversight/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:39+00:00"
+    },
+    {
+      "domain": "bcfp.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Consumer Financial Protection Bureau",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.consumerfinance.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Interactive Regulations",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulatory Agenda",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
+          "portal": "official-site"
+        },
+        {
+          "label": "The Council of Economic Advisers estimates that since 2011, the CFPB has cost consumers between $237",
+          "url": "https://www.whitehouse.gov/research/2026/02/estimating-the-cost-of-the-consumer-financial-protection-bureau-to-consumers/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:40+00:00"
+    },
+    {
+      "domain": "bebest.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/fostering-the-future-together/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:40+00:00"
+    },
+    {
+      "domain": "benefeds.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Office of Personnel Management",
+      "city": "Washington, DC",
+      "state": "DC",
+      "official_url": "https://www.benefeds.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:40+00:00"
+    },
+    {
+      "domain": "benefits.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.usa.gov/benefit-finder?utm_source=usa_benefits-gov&utm_medium=redirect&utm_campaign=redirect_benefits-gov&modal=b-welcome-1899",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:40+00:00"
+    },
+    {
+      "domain": "bep.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.bep.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Regulations.gov",
+          "url": "https://www.regulations.gov",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:40+00:00"
+    },
+    {
+      "domain": "billetes.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Board of Governors of the Federal Reserve",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.uscurrency.gov/es",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "https://www.regulations.gov/",
+          "url": "https://www.regulations.gov/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:41+00:00"
+    },
+    {
+      "domain": "biomassboard.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Energy",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://biomassboard.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:41+00:00"
+    },
+    {
+      "domain": "biometriccoe.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Justice",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://fbibiospecs.fbi.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "eRulemaking",
+          "url": "https://www.regulations.gov/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:41+00:00"
+    },
+    {
+      "domain": "biometrics.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Homeland Security",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.dhs.gov/biometrics",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Budget & Performance",
+          "url": "https://www.dhs.gov/budget-performance",
+          "portal": "official-site"
+        },
+        {
+          "label": "Laws & Regulations",
+          "url": "https://www.dhs.gov/laws-regulations",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget and Performance",
+          "url": "https://www.dhs.gov/performance-financial-reports",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:41+00:00"
+    },
+    {
+      "domain": "biopreferred.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Agriculture",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://biopreferred.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:41+00:00"
+    },
+    {
+      "domain": "birthcontrol.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://reproductivehealthservices.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:41+00:00"
+    },
+    {
+      "domain": "bis.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Commerce",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.bis.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Regulations",
+          "url": "https://www.bis.gov/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Export Administration Regulations",
+          "url": "https://www.bis.gov/regulations/ear",
+          "portal": "official-site"
+        },
+        {
+          "label": "Docket BIS-2025-0023",
+          "url": "https://www.regulations.gov/docket/BIS-2025-0023/document",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chemical Weapons Convention Regulations (CWCR)",
+          "url": "https://www.bis.gov/regulations/cwc",
+          "portal": "official-site"
+        },
+        {
+          "label": "Federal Register Notices",
+          "url": "https://www.bis.gov/regulations/federal-register-notices",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:41+00:00"
+    },
+    {
+      "domain": "bjs.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Justice",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://bjs.ojp.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:41+00:00"
+    },
+    {
+      "domain": "blackhistorymonth.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Library of Congress",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.blackhistorymonth.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:41+00:00"
+    },
+    {
+      "domain": "bldrdoc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Commerce",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://bldrdoc.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "bls.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Labor",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://bls.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "bluecampaign.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Homeland Security",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.dhs.gov/blue-campaign",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "blueroof.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Defense",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://blueroof.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "boemre.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://boemre.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "bondpro.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://bondpro.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Auction Regulations (UOC)",
+          "url": "https://bondpro.gov/laws-and-regulations/auction-regulations-uoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "About Laws and Regulations",
+          "url": "https://bondpro.gov/laws-and-regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Collateral Programs",
+          "url": "https://bondpro.gov/laws-and-regulations/collateral-programs/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Commercial Book-Entry Regulations (TRADES)",
+          "url": "https://bondpro.gov/laws-and-regulations/trades/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Frauds, Phonies, & Scams",
+          "url": "https://bondpro.gov/laws-and-regulations/fraud/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Government Securities Act (GSA) Regulations",
+          "url": "https://bondpro.gov/laws-and-regulations/gsa/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Large Position Reporting (LPR)",
+          "url": "https://bondpro.gov/laws-and-regulations/gsa/lpr-reports/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Redemption (Buyback) Operations Regulations",
+          "url": "https://bondpro.gov/laws-and-regulations/buyback-rules/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "bop.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Justice",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://bop.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "broadbandmap.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Federal Communications Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://broadbandmap.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "btfa.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.doi.gov/ost",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Budget Information",
+          "url": "https://www.doi.gov/ost/budget-information",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget & Performance",
+          "url": "https://www.doi.gov/bpp",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "bts.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Transportation",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://bts.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "budget.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/omb/?utm_source=budget.gov",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "budgetlob.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Education",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://budgetlob.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "business.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Small Business Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.sba.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "buyamerican.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.madeinamerica.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Federal Acquisition Regulation",
+          "url": "https://www.acquisition.gov/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "campusdrugprevention.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Justice",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://campusdrugprevention.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:42+00:00"
+    },
+    {
+      "domain": "cao.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "DC",
+      "state": "DC",
+      "official_url": "https://cao.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "cap.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Defense",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.gocivilairpatrol.com/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Regulations",
+          "url": "https://www.gocivilairpatrol.com/members/publications/indexes-regulations-and-manuals-1700/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulations For Preview",
+          "url": "https://www.gocivilairpatrol.com/members/publications/regulations-for-preview/",
+          "portal": "official-site"
+        },
+        {
+          "label": "National Cadet Advisory Council",
+          "url": "https://www.gocivilairpatrol.com/programs/cadets/activities/cac/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Finance Regulations",
+          "url": "https://www.gocivilairpatrol.com/members/cap-national-hq/financial-management/wing-administrator-tool-box/finance-regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "National Legislative Day \u2014 2027",
+          "url": "https://www.gocivilairpatrol.com/members/cap-national-hq/government-relations/national-legislative-day-2027/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Legislative Membership",
+          "url": "https://www.gocivilairpatrol.com/members/cap-national-hq/government-relations/legislative-membership/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Congressional Squadron",
+          "url": "https://www.gocivilairpatrol.com/members/cap-national-hq/government-relations/legislative-membership/congressional-squadron/",
+          "portal": "official-site"
+        },
+        {
+          "label": "State Legislative Squadrons",
+          "url": "https://www.gocivilairpatrol.com/members/cap-national-hq/government-relations/legislative-membership/state-legislative-squadrons/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "capital.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Architect of the Capitol",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.aoc.gov/virtual-capitol",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "capitalgiftshop.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Architect of the Capitol",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://capitalgiftshop.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "capitol.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Architect of the Capitol",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.aoc.gov/virtual-capitol",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "capitolgiftshop.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Architect of the Capitol",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://capitolgiftshop.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "capnhq.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Defense",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.capnhq.gov/Auth/Identity/Account/eServicesLogin",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "case.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Judicial",
+      "organization": "Administrative Office of the United States Courts",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://case.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "cavc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Judicial",
+      "organization": "Administrative Office of the United States Courts",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cavc.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "cbca.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cbca.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "cbi-epa.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Environmental Protection Agency",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cbi-epa.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "cbo.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Congressional Budget Office",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cbo.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "cbonews.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Congressional Budget Office",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cbonews.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "cbp.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Homeland Security",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.cbp.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "ccac.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.ccac.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Public Meetings",
+          "url": "https://www.ccac.gov/meetings/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "ccb.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Library of Congress",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://ccb.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "CCB Regulations",
+          "url": "https://www.copyright.gov/title37/#subchapterB",
+          "portal": "official-site"
+        },
+        {
+          "label": "Final Determinations",
+          "url": "https://dockets.ccb.gov/search/documents?search=&docTypeGroup=type%3A19&partyName=&startDate=&endDate=&columns=docket&columns=id&columns=documentTitle&columns=documentType&columns=parties&columns=submittedDate",
+          "portal": "official-site"
+        },
+        {
+          "label": "CASE Act Text",
+          "url": "https://copyright.gov/legislation/copyright-small-claims.pdf",
+          "portal": "official-site"
+        },
+        {
+          "label": "eCCB \u2013 Electronic Filing and Case Management System",
+          "url": "https://dockets.ccb.gov/#about",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:43+00:00"
+    },
+    {
+      "domain": "cdfifund.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.cdfifund.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Regulations.gov",
+          "url": "https://www.regulations.gov",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "cdo.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.councils.gov/cdoc/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "News & Events",
+          "url": "https://www.councils.gov/news-events/?council=CDOC",
+          "portal": "official-site"
+        },
+        {
+          "label": "Resources",
+          "url": "https://www.councils.gov/resources/?council=CDOC",
+          "portal": "official-site"
+        },
+        {
+          "label": "M-25-06 Re-establishing the Chief Data Officer Council (opens in a new tab)",
+          "url": "https://www.cdo.gov/assets/documents/M-25-06-Re-establishing-the-Chief-Data-Officer-Council.pdf",
+          "portal": "official-site"
+        },
+        {
+          "label": "here (opens in a new tab)",
+          "url": "https://www.councils.gov/docs/cdo-council-charter-9.30.25-1-.pdf",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Data Officers Council",
+          "url": "https://www.councils.gov/cdoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Financial Officers Council",
+          "url": "https://www.councils.gov/cfoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Human Capital Officers Council (opens in a new tab)",
+          "url": "https://www.chcoc.gov/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Information Officers Council",
+          "url": "https://www.councils.gov/cioc/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "cecc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "United States House of Representatives",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.cecc.gov:443/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "people/Congressional-Executive-Commission-on-China/100094889904569",
+          "url": "https://www.facebook.com/people/Congressional-Executive-Commission-on-China/100094889904569",
+          "portal": "official-site"
+        },
+        {
+          "label": "company/congressional-executive-commission-on-china",
+          "url": "https://www.linkedin.com/company/congressional-executive-commission-on-china",
+          "portal": "official-site"
+        },
+        {
+          "label": "Legislative Mandate",
+          "url": "https://www.cecc.gov:443/about/legislative-mandate",
+          "portal": "official-site"
+        },
+        {
+          "label": "Commission Analysis",
+          "url": "https://www.cecc.gov:443/publications/commission-analysis",
+          "portal": "official-site"
+        },
+        {
+          "label": "Commission Analysis",
+          "url": "https://www.cecc.gov:443/resources/commission-analysis",
+          "portal": "official-site"
+        },
+        {
+          "label": "Legislative Projects",
+          "url": "https://www.cecc.gov:443/resources/legislation",
+          "portal": "official-site"
+        },
+        {
+          "label": "Subscribe to Updates",
+          "url": "https://www.cecc.gov:443/contact-us/subscribe-to-commission-announcements-and-newsletters",
+          "portal": "official-site"
+        },
+        {
+          "label": "CECC Releases Report on the PRC\u2019s Long Arm of Repression Abroad",
+          "url": "https://www.cecc.gov/publications/commission-analysis/report-prcs-transnational-repression-and-malign-influence-2025",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "census.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Commerce",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.census.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "cfa.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "U.S. Commission of Fine Arts",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cfa.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Legislative History",
+          "url": "https://cfa.gov/about-cfa/legislative-history",
+          "portal": "official-site"
+        },
+        {
+          "label": "Upcoming Meetings",
+          "url": "https://cfa.gov/upcoming-meetings",
+          "portal": "official-site"
+        },
+        {
+          "label": "CFA Meeting \u203a",
+          "url": "https://cfa.gov/upcoming-meetings#block-views-meetings-next-block-4",
+          "portal": "official-site"
+        },
+        {
+          "label": "Old Georgetown Meeting \u203a",
+          "url": "https://cfa.gov/upcoming-meetings#block-views-meetings-next-block-5",
+          "portal": "official-site"
+        },
+        {
+          "label": "See all Meetings & Deadlines \u203a",
+          "url": "https://www.cfa.gov/upcoming-meetings",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget & Performance",
+          "url": "https://cfa.gov/budget-performance",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "cfius.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cfius.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "cfo.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "DC",
+      "state": "DC",
+      "official_url": "https://www.councils.gov/cfoc/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Chief Data Officers Council",
+          "url": "https://www.councils.gov/cdoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Financial Officers Council",
+          "url": "https://www.councils.gov/cfoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Human Capital Officers Council (opens in a new tab)",
+          "url": "https://www.chcoc.gov/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Information Officers Council",
+          "url": "https://www.councils.gov/cioc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Super Intelligence Officers Council",
+          "url": "https://www.councils.gov/csioc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Federal Financial Assistance",
+          "url": "https://www.councils.gov/coffa/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Evaluation Officer Council",
+          "url": "https://www.councils.gov/eoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Federal Privacy Council",
+          "url": "https://www.councils.gov/fpc/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "cfpa.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Consumer Financial Protection Bureau",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.consumerfinance.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Interactive Regulations",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulatory Agenda",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
+          "portal": "official-site"
+        },
+        {
+          "label": "The Council of Economic Advisers estimates that since 2011, the CFPB has cost consumers between $237",
+          "url": "https://www.whitehouse.gov/research/2026/02/estimating-the-cost-of-the-consumer-financial-protection-bureau-to-consumers/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "cfpb.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Consumer Financial Protection Bureau",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.consumerfinance.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Interactive Regulations",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulatory Agenda",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
+          "portal": "official-site"
+        },
+        {
+          "label": "The Council of Economic Advisers estimates that since 2011, the CFPB has cost consumers between $237",
+          "url": "https://www.whitehouse.gov/research/2026/02/estimating-the-cost-of-the-consumer-financial-protection-bureau-to-consumers/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "cftc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Commodity Futures Trading Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.cftc.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "exit/index.htm",
+          "url": "https://www.cftc.gov/exit/index.htm?https://www.linkedin.com/company/commodity-futures-trading-commission",
+          "portal": "official-site"
+        },
+        {
+          "label": "The Commission",
+          "url": "https://www.cftc.gov/About/AboutTheCommission",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget & Performance",
+          "url": "https://www.cftc.gov/About/CFTCReports/index.htm",
+          "portal": "official-site"
+        },
+        {
+          "label": "Law & Regulation",
+          "url": "https://www.cftc.gov/LawRegulation/index.htm",
+          "portal": "official-site"
+        },
+        {
+          "label": "Commodity Exchange Act & Regulations",
+          "url": "https://www.cftc.gov/LawRegulation/CommodityExchangeAct/index.htm",
+          "portal": "official-site"
+        },
+        {
+          "label": "Public Statements & Remarks: Remarks for December 10, 2026 Meeting of the Financial Stability Oversi",
+          "url": "https://www.cftc.gov/PressRoom/SpeechesTestimony/opaselig16",
+          "portal": "official-site"
+        },
+        {
+          "label": "CFTC Regulations",
+          "url": "http://www.ecfr.gov/cgi-bin/text-idx?gp=&SID=5dc23cf6b50574003213bb5505efda0e&mc=true&tpl=/ecfrbrowse/Title17/17chapterI.tpl",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "challenge.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.challenge.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Performance reports",
+          "url": "https://www.gsa.gov/reference/reports/budget-performance",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "chcoc.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Office of Personnel Management",
+      "city": "Washington, DC",
+      "state": "DC",
+      "official_url": "https://www.opm.gov/chcoc",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "FY 2025 Congressional Budget Justification",
+          "url": "https://www.opm.gov/about-us/fy-2025-congressional-budget-justification-and-annual-performance-plan/",
+          "portal": "official-site"
+        },
+        {
+          "label": "FY 2026 Congressional Budget Justification",
+          "url": "https://www.opm.gov/about-us/fy-2026-congressional-budget-justification/",
+          "portal": "official-site"
+        },
+        {
+          "label": "FY 2027 Congressional Budget Justification",
+          "url": "https://www.opm.gov/about-us/fy-2027-congressional-budget-justification/",
+          "portal": "official-site"
+        },
+        {
+          "label": "CHCO Council",
+          "url": "https://www.opm.gov/policy-data-oversight/chco-council/",
+          "portal": "official-site"
+        },
+        {
+          "label": "CHCO Council",
+          "url": "https://www.opm.gov/chcoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "CHCO Council Charter",
+          "url": "https://www.opm.gov/chcoc/chco-council-charter.pdf",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "childcare.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://childcare.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "childreninadversity.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of State",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://childreninadversity.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:44+00:00"
+    },
+    {
+      "domain": "childstats.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Education",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.childstats.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "childwelfare.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Health and Human Services",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://childwelfare.gov/",
+      "status": "http_404",
+      "http_status": 404,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "chips.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Commerce",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.nist.gov/chips",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Budget & Planning",
+          "url": "https://www.nist.gov/about-nist/budget-planning",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "cia.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Central Intelligence Agency",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.cia.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "cigie.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Council of the Inspectors General on Integrity and Efficiency",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cigie.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "cio.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.councils.gov/cioc/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "News & Events",
+          "url": "https://www.councils.gov/news-events/?council=CIOC",
+          "portal": "official-site"
+        },
+        {
+          "label": "Resources",
+          "url": "https://www.councils.gov/resources/?council=CIOC",
+          "portal": "official-site"
+        },
+        {
+          "label": "CIO Council Charter (opens in a new tab)",
+          "url": "https://www.councils.gov/docs/CIOC-Charter-Dec-2020.pdf",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Data Officers Council",
+          "url": "https://www.councils.gov/cdoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Financial Officers Council",
+          "url": "https://www.councils.gov/cfoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Human Capital Officers Council (opens in a new tab)",
+          "url": "https://www.chcoc.gov/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Information Officers Council",
+          "url": "https://www.councils.gov/cioc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Super Intelligence Officers Council",
+          "url": "https://www.councils.gov/csioc/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "citap.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Energy",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://citap.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "citizenscience.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.usa.gov/citizen-science",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "cjis.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Justice",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cjis.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "cloud.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cloud.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Performance reports",
+          "url": "https://www.gsa.gov/reference/reports/budget-performance",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "cmts.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Defense",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cmts.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:45+00:00"
+    },
+    {
+      "domain": "cncs.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Corporation for National and Community Service",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cncs.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "cns.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Corporation for National and Community Service",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://cns.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "code.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://code.gov/",
+      "status": "http_404",
+      "http_status": 404,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "coffa.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.councils.gov/coffa/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Resources",
+          "url": "https://www.councils.gov/resources/?council=COFFA",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Data Officers Council",
+          "url": "https://www.councils.gov/cdoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Financial Officers Council",
+          "url": "https://www.councils.gov/cfoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Human Capital Officers Council (opens in a new tab)",
+          "url": "https://www.chcoc.gov/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Information Officers Council",
+          "url": "https://www.councils.gov/cioc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Super Intelligence Officers Council",
+          "url": "https://www.councils.gov/csioc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Federal Financial Assistance",
+          "url": "https://www.councils.gov/coffa/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Evaluation Officer Council",
+          "url": "https://www.councils.gov/eoc/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "coil.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Open World Leadership Center",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://coil.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "coldcaserecords.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Civil Rights Cold Case Records Review Board",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.coldcaserecords.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Reports",
+          "url": "https://www.coldcaserecords.gov/budget-and-performance",
+          "portal": "official-site"
+        },
+        {
+          "label": "Budget and performance reports",
+          "url": "https://www.coldcaserecords.gov/budget-and-performance/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "collegenavigator.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Education",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://collegenavigator.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "commerce.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of Commerce",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://commerce.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "complaintreferralexpress.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://complaintreferralexpress.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "compliance.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Office of Congressional Workplace Rights",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://compliance.gov/",
+      "status": "unreachable",
+      "http_status": null,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "comptrollerofthecurrency.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Treasury",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://comptrollerofthecurrency.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Legislative Affairs",
+          "url": "https://comptrollerofthecurrency.gov/about/connect-with-us/legislative-affairs/index-legislative-affairs.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Dispute Resolution",
+          "url": "https://comptrollerofthecurrency.gov/topics/supervision-and-examination/dispute-resolution/index-dispute-resolution.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Laws & Regulations",
+          "url": "https://comptrollerofthecurrency.gov/topics/laws-and-regulations/index-laws-and-regulations.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "OCC Regulations",
+          "url": "https://comptrollerofthecurrency.gov/topics/laws-and-regulations/occ-regulations/index-occ-regulations.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Enforcement Actions",
+          "url": "https://comptrollerofthecurrency.gov/topics/laws-and-regulations/enforcement-actions/index-enforcement-actions.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Interpretations & Precedents",
+          "url": "https://comptrollerofthecurrency.gov/topics/laws-and-regulations/interpretations-and-precedents/index-interpretations-and-precedents.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Litigation",
+          "url": "https://comptrollerofthecurrency.gov/topics/laws-and-regulations/litigation/index-litigation.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Comptroller Gould Issues Statement at Financial Stability Oversight Council Meeting",
+          "url": "https://comptrollerofthecurrency.gov/news-issuances/news-releases/2026/nr-occ-2026-114.html",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "computersforlearning.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://computersforlearning.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "congress.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Library of Congress",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://congress.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "congressionaldirectory.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Government Publishing Office",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.govinfo.gov/app/collection/cdir",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:46+00:00"
+    },
+    {
+      "domain": "congressionalrecord.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Government Publishing Office",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.govinfo.gov/app/collection/crec",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "conservation.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Department of the Interior",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.conservation.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "consumer.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Federal Trade Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://consumer.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "consumerbureau.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Consumer Financial Protection Bureau",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.consumerfinance.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Interactive Regulations",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulatory Agenda",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
+          "portal": "official-site"
+        },
+        {
+          "label": "The Council of Economic Advisers estimates that since 2011, the CFPB has cost consumers between $237",
+          "url": "https://www.whitehouse.gov/research/2026/02/estimating-the-cost-of-the-consumer-financial-protection-bureau-to-consumers/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "consumerfinance.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Consumer Financial Protection Bureau",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.consumerfinance.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Interactive Regulations",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulatory Agenda",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
+          "portal": "official-site"
+        },
+        {
+          "label": "The Council of Economic Advisers estimates that since 2011, the CFPB has cost consumers between $237",
+          "url": "https://www.whitehouse.gov/research/2026/02/estimating-the-cost-of-the-consumer-financial-protection-bureau-to-consumers/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "consumerfinancial.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Consumer Financial Protection Bureau",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.consumerfinance.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Interactive Regulations",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulatory Agenda",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
+          "portal": "official-site"
+        },
+        {
+          "label": "The Council of Economic Advisers estimates that since 2011, the CFPB has cost consumers between $237",
+          "url": "https://www.whitehouse.gov/research/2026/02/estimating-the-cost-of-the-consumer-financial-protection-bureau-to-consumers/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "consumerfinancialprotectionbureau.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Consumer Financial Protection Bureau",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.consumerfinance.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Interactive Regulations",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulatory Agenda",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
+          "portal": "official-site"
+        },
+        {
+          "label": "The Council of Economic Advisers estimates that since 2011, the CFPB has cost consumers between $237",
+          "url": "https://www.whitehouse.gov/research/2026/02/estimating-the-cost-of-the-consumer-financial-protection-bureau-to-consumers/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "consumerprotectionbureau.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Consumer Financial Protection Bureau",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.consumerfinance.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Interactive Regulations",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Regulatory Agenda",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
+          "portal": "official-site"
+        },
+        {
+          "label": "The Council of Economic Advisers estimates that since 2011, the CFPB has cost consumers between $237",
+          "url": "https://www.whitehouse.gov/research/2026/02/estimating-the-cost-of-the-consumer-financial-protection-bureau-to-consumers/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "consumersentinel.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Federal Trade Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://consumersentinel.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "consumidor.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Federal Trade Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://consumidor.gov/",
+      "status": "http_403",
+      "http_status": 403,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "contractdirectory.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://sam.gov:443/contracting",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "copyright.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Library of Congress",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://copyright.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Regulations",
+          "url": "https://copyright.gov/title37/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Legislative Developments",
+          "url": "https://copyright.gov/legislation/",
+          "portal": "official-site"
+        },
+        {
+          "label": "U.S. Copyright Office Issues Notice of Inquiry on Music Modernization Act\u2019s Blanket License Regulati",
+          "url": "https://copyright.gov/newsnet/2026/1102.html",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "copyrightclaimsboard.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "Library of Congress",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.ccb.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "CCB Regulations",
+          "url": "https://www.copyright.gov/title37/#subchapterB",
+          "portal": "official-site"
+        },
+        {
+          "label": "Final Determinations",
+          "url": "https://dockets.ccb.gov/search/documents?search=&docTypeGroup=type%3A19&partyName=&startDate=&endDate=&columns=docket&columns=id&columns=documentTitle&columns=documentType&columns=parties&columns=submittedDate",
+          "portal": "official-site"
+        },
+        {
+          "label": "CASE Act Text",
+          "url": "https://copyright.gov/legislation/copyright-small-claims.pdf",
+          "portal": "official-site"
+        },
+        {
+          "label": "eCCB \u2013 Electronic Filing and Case Management System",
+          "url": "https://dockets.ccb.gov/#about",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:47+00:00"
+    },
+    {
+      "domain": "coronavirus.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/lab-leak-true-origins-of-covid-19/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:48+00:00"
+    },
+    {
+      "domain": "councils.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "General Services Administration",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.councils.gov/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Chief Data Officers Council (CDOC) About CDOC",
+          "url": "https://www.councils.gov/cdoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Financial Officers Council (CFOC) About CFOC",
+          "url": "https://www.councils.gov/cfoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Human Capital Officers Council (CHCOC) About CHCOC (opens in a new tab)",
+          "url": "https://www.chcoc.gov/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Information Officers Council (CIOC) About CIOC",
+          "url": "https://www.councils.gov/cioc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Chief Super Intelligence Officers Council (CSIOC) About CSIOC",
+          "url": "https://www.councils.gov/csioc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Federal Financial Assistance (COFFA) About COFFA",
+          "url": "https://www.councils.gov/coffa/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Evaluation Officer Council (EOC) About EOC",
+          "url": "https://www.councils.gov/eoc/",
+          "portal": "official-site"
+        },
+        {
+          "label": "Federal Privacy Council (FPC) About FPC",
+          "url": "https://www.councils.gov/fpc/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:48+00:00"
+    },
+    {
+      "domain": "covid.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/lab-leak-true-origins-of-covid-19/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:48+00:00"
+    },
+    {
+      "domain": "covidtest.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Executive",
+      "organization": "Executive Office of the President",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://www.whitehouse.gov/lab-leak-true-origins-of-covid-19/",
+      "status": "verified",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [
+        {
+          "label": "Office of Management and Budget",
+          "url": "https://www.whitehouse.gov/omb",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council of Economic Advisors",
+          "url": "https://www.whitehouse.gov/cea",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Environmental Quality",
+          "url": "https://www.whitehouse.gov/ceq",
+          "portal": "official-site"
+        },
+        {
+          "label": "Council on Sports, Fitness, and Nutrition",
+          "url": "https://www.whitehouse.gov/presidents-sports-council/",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-20T06:27:48+00:00"
     }
   ]
 }
