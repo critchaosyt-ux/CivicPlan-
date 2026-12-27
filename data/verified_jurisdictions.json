@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T06:27:57+00:00",
+  "generated_at": "2026-12-27T06:29:48+00:00",
   "source": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
   "storage_policy": "directory_metadata_only_no_pdfs_or_summaries",
-  "total_cisa_matching": 14195,
+  "total_cisa_matching": 14216,
   "total_output_records": 200,
   "counts_by_status": {
     "verified": 73,
-    "reachable_no_civic_links": 56,
-    "unreachable": 49,
+    "reachable_no_civic_links": 58,
+    "unreachable": 47,
     "http_403": 19,
     "http_406": 1,
     "http_404": 2
@@ -71,7 +71,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "nasa.gov",
@@ -87,7 +87,7 @@
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "15 min read Agenda diaria de la misi\u00f3n a la Luna de Artemis II de la NASA article 9 months ago",
+          "label": "15 min read Agenda diaria de la misi\u00f3n a la Luna de Artemis II de la NASA article 10 months ago",
           "url": "https://www.nasa.gov/es/agenda-diaria-de-la-mision-a-la-luna-de-artemis-ii-de-la-nasa/",
           "portal": "official-site"
         },
@@ -102,7 +102,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "usgeo.gov",
@@ -117,7 +117,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "ecr.gov",
@@ -132,7 +132,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "udall.gov",
@@ -153,7 +153,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "lbl.gov",
@@ -168,7 +168,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "llnl.gov",
@@ -183,7 +183,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "nersc.gov",
@@ -204,7 +204,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "piedrasblancas.gov",
@@ -219,7 +219,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "presidio.gov",
@@ -240,7 +240,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "presidiocommercial.gov",
@@ -261,7 +261,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "presidiotrust.gov",
@@ -292,7 +292,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:21+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "presidiotunneltops.gov",
@@ -313,7 +313,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "bor.gov",
@@ -328,7 +328,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "cupcao.gov",
@@ -343,7 +343,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "driveelectric.gov",
@@ -358,7 +358,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "lcrmscp.gov",
@@ -373,7 +373,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "mitigationcommission.gov",
@@ -404,7 +404,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "nlr.gov",
@@ -419,7 +419,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "nrelhub.gov",
@@ -434,7 +434,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "salmonrecovery.gov",
@@ -449,7 +449,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "usbr.gov",
@@ -464,7 +464,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "wapa.gov",
@@ -490,7 +490,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "18f.gov",
@@ -505,7 +505,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "250.gov",
@@ -520,7 +520,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "400yaahc.gov",
@@ -535,7 +535,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:16+00:00"
     },
     {
       "domain": "911.gov",
@@ -561,7 +561,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "abd.gov",
@@ -576,7 +576,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:22+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "abilityone.gov",
@@ -587,11 +587,52 @@
       "city": "Washington",
       "state": "DC",
       "official_url": "https://abilityone.gov/",
-      "status": "reachable_no_civic_links",
+      "status": "verified",
       "http_status": 200,
       "portals_detected": [],
-      "civic_links": [],
-      "verified_at": "2026-12-20T06:27:23+00:00"
+      "civic_links": [
+        {
+          "label": "Commission",
+          "url": "https://abilityone.gov/commission/index.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Mission and Vision",
+          "url": "https://abilityone.gov/commission/mission.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Members",
+          "url": "https://abilityone.gov/commission/commission.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Policy Declaration",
+          "url": "https://abilityone.gov/commission/policy.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Minimum Wage Actions",
+          "url": "https://abilityone.gov/commission/commision_declaration.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Commission Meetings",
+          "url": "https://abilityone.gov/commission/meetings.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Congressional Budget Justification",
+          "url": "https://abilityone.gov/cj/index.html",
+          "portal": "official-site"
+        },
+        {
+          "label": "Performance and Accountability",
+          "url": "https://abilityone.gov/commission/performance.html",
+          "portal": "official-site"
+        }
+      ],
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "accedeainternet.gov",
@@ -606,7 +647,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:23+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "access-board.gov",
@@ -621,7 +662,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:23+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "acf.gov",
@@ -636,7 +677,7 @@
       "http_status": 202,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:23+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "achp.gov",
@@ -651,7 +692,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:23+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "acl.gov",
@@ -687,7 +728,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:23+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "acquisition.gov",
@@ -738,7 +779,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:23+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "acquisitiongateway.gov",
@@ -753,7 +794,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:24+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "acus.gov",
@@ -768,7 +809,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:24+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "ada.gov",
@@ -809,7 +850,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:24+00:00"
+      "verified_at": "2026-12-27T06:29:17+00:00"
     },
     {
       "domain": "adams.gov",
@@ -824,7 +865,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:24+00:00"
+      "verified_at": "2026-12-27T06:29:18+00:00"
     },
     {
       "domain": "adf.gov",
@@ -839,7 +880,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:24+00:00"
+      "verified_at": "2026-12-27T06:29:18+00:00"
     },
     {
       "domain": "adlnet.gov",
@@ -854,7 +895,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:24+00:00"
+      "verified_at": "2026-12-27T06:29:18+00:00"
     },
     {
       "domain": "adr.gov",
@@ -869,7 +910,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:31+00:00"
+      "verified_at": "2026-12-27T06:29:26+00:00"
     },
     {
       "domain": "afadvantage.gov",
@@ -884,7 +925,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:26+00:00"
     },
     {
       "domain": "aff.gov",
@@ -894,12 +935,12 @@
       "organization": "Department of Agriculture",
       "city": "Washington",
       "state": "DC",
-      "official_url": "https://aff.gov/",
-      "status": "unreachable",
-      "http_status": null,
+      "official_url": "https://www.aff.gov/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:26+00:00"
     },
     {
       "domain": "afrh.gov",
@@ -914,7 +955,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:26+00:00"
     },
     {
       "domain": "africanamericanhistorymonth.gov",
@@ -929,7 +970,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "aftac.gov",
@@ -944,7 +985,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "ag.gov",
@@ -959,7 +1000,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "aging.gov",
@@ -974,7 +1015,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "agingstats.gov",
@@ -989,7 +1030,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "ai.gov",
@@ -1004,7 +1045,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "aicenter.gov",
@@ -1019,7 +1060,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:32+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "aids.gov",
@@ -1040,7 +1081,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:33+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "aiexports.gov",
@@ -1055,7 +1096,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:33+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "airknowledge.gov",
@@ -1070,7 +1111,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:33+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "airnow.gov",
@@ -1085,7 +1126,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:33+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "aiworkforcehub.gov",
@@ -1100,7 +1141,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:33+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "alertaenlinea.gov",
@@ -1115,7 +1156,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "alien.gov",
@@ -1151,7 +1192,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:27+00:00"
     },
     {
       "domain": "aliens.gov",
@@ -1187,7 +1228,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "altusandc.gov",
@@ -1202,7 +1243,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "ama.gov",
@@ -1217,7 +1258,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "amberalert.gov",
@@ -1232,7 +1273,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "america.gov",
@@ -1247,7 +1288,22 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
+    },
+    {
+      "domain": "america250.gov",
+      "is_strict_gov": true,
+      "level": "Federal",
+      "domain_type": "Federal - Legislative",
+      "organization": "U.S. Semiquincentennial Commission",
+      "city": "Washington",
+      "state": "DC",
+      "official_url": "https://america250.org/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
+      "portals_detected": [],
+      "civic_links": [],
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "americabydesign.gov",
@@ -1262,7 +1318,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "americanmemory.gov",
@@ -1277,7 +1333,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "americaslibrary.gov",
@@ -1292,7 +1348,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:34+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "americorps.gov",
@@ -1307,7 +1363,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:35+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "americorpsoig.gov",
@@ -1322,7 +1378,7 @@
       "http_status": 406,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:35+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "amtrakoig.gov",
@@ -1343,7 +1399,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:35+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "aoa.gov",
@@ -1379,7 +1435,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:35+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "aoc.gov",
@@ -1394,7 +1450,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:35+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "aocoig.gov",
@@ -1415,7 +1471,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:35+00:00"
+      "verified_at": "2026-12-27T06:29:28+00:00"
     },
     {
       "domain": "ap.gov",
@@ -1456,7 +1512,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:35+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "app.gov",
@@ -1492,7 +1548,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:36+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "applicationmanager.gov",
@@ -1507,7 +1563,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:36+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "apprenticeship.gov",
@@ -1528,7 +1584,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:36+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "apprenticeships.gov",
@@ -1549,7 +1605,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:36+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "arc.gov",
@@ -1585,7 +1641,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:36+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "arcade.gov",
@@ -1621,7 +1677,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:36+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "arcades.gov",
@@ -1657,7 +1713,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:36+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "arpa-h.gov",
@@ -1678,7 +1734,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:36+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "arpah.gov",
@@ -1699,7 +1755,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:36+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "arts.gov",
@@ -1720,7 +1776,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:37+00:00"
+      "verified_at": "2026-12-27T06:29:29+00:00"
     },
     {
       "domain": "asap.gov",
@@ -1730,12 +1786,12 @@
       "organization": "Department of the Treasury",
       "city": "Washington",
       "state": "DC",
-      "official_url": "https://caia.treasury.gov/as/authorization.oauth2?scope=openid&response_type=code&redirect_uri=https%3A%2F%2Fwww.asap.gov%2FASAPGov%2Foidc-callback&state=zIWGy3-FBrdetzpkbqwd9AkdUWg6L6h47CK56V97Zeg&code_challenge_method=S256&client_id=cd4a049e-a956-4c7b-a73a-dc84bf559a95&code_challenge=716_mP7nNfyhb-BjsGQlqYtiEp8CGngG95CPUwMhVTo",
+      "official_url": "https://caia.treasury.gov/as/authorization.oauth2?scope=openid&response_type=code&redirect_uri=https%3A%2F%2Fwww.asap.gov%2FASAPGov%2Foidc-callback&state=hVwSROe0gyX00q3JCt_KKG1axXwhCHIMjO7PBRJDHA4&code_challenge_method=S256&client_id=cd4a049e-a956-4c7b-a73a-dc84bf559a95&code_challenge=Pnik4UwklzM7cfOkm9PIyRqEyp9sxrSzUuSkcpNOTyo",
       "status": "reachable_no_civic_links",
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:37+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "asc.gov",
@@ -1771,7 +1827,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:37+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "asianpacificheritage.gov",
@@ -1786,7 +1842,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:38+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "aspr.gov",
@@ -1801,7 +1857,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:38+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "assistantdemocraticleader.gov",
@@ -1816,7 +1872,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:38+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "atf.gov",
@@ -1831,7 +1887,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:38+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "ayudaconmibanco.gov",
@@ -1846,7 +1902,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:38+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "bankanswers.gov",
@@ -1861,7 +1917,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:39+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "bankcustomer.gov",
@@ -1876,7 +1932,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:39+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "bankcustomerassistance.gov",
@@ -1891,7 +1947,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:39+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "bankhelp.gov",
@@ -1906,7 +1962,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:39+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "banknet.gov",
@@ -1921,7 +1977,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:39+00:00"
+      "verified_at": "2026-12-27T06:29:30+00:00"
     },
     {
       "domain": "bankruptcy.gov",
@@ -1936,7 +1992,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:39+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "bats.gov",
@@ -1951,7 +2007,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:39+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "bbg.gov",
@@ -1972,7 +2028,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:39+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "bcfp.gov",
@@ -1988,11 +2044,6 @@
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "Interactive Regulations",
-          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
-          "portal": "official-site"
-        },
-        {
           "label": "Regulatory Agenda",
           "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
           "portal": "official-site"
@@ -2003,7 +2054,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:40+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "bebest.gov",
@@ -2039,7 +2090,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:40+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "benefeds.gov",
@@ -2054,7 +2105,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:40+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "benefits.gov",
@@ -2069,7 +2120,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:40+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "bep.gov",
@@ -2090,7 +2141,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:40+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "billetes.gov",
@@ -2111,7 +2162,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:41+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "biomassboard.gov",
@@ -2126,7 +2177,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:41+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "biometriccoe.gov",
@@ -2147,7 +2198,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:41+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "biometrics.gov",
@@ -2178,7 +2229,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:41+00:00"
+      "verified_at": "2026-12-27T06:29:31+00:00"
     },
     {
       "domain": "biopreferred.gov",
@@ -2193,7 +2244,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:41+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "birthcontrol.gov",
@@ -2208,7 +2259,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:41+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "bis.gov",
@@ -2249,7 +2300,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:41+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "bjs.gov",
@@ -2264,7 +2315,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:41+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "blackhistorymonth.gov",
@@ -2279,7 +2330,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:41+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "bldrdoc.gov",
@@ -2294,7 +2345,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "bls.gov",
@@ -2309,7 +2360,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "bluecampaign.gov",
@@ -2324,7 +2375,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "blueroof.gov",
@@ -2339,7 +2390,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "boemre.gov",
@@ -2354,7 +2405,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "bondpro.gov",
@@ -2410,7 +2461,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "bop.gov",
@@ -2425,7 +2476,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "broadbandmap.gov",
@@ -2440,7 +2491,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "btfa.gov",
@@ -2466,7 +2517,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "bts.gov",
@@ -2481,7 +2532,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "budget.gov",
@@ -2517,7 +2568,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:32+00:00"
     },
     {
       "domain": "budgetlob.gov",
@@ -2532,7 +2583,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "business.gov",
@@ -2547,7 +2598,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "buyamerican.gov",
@@ -2568,7 +2619,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "campusdrugprevention.gov",
@@ -2583,7 +2634,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:42+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "cao.gov",
@@ -2598,7 +2649,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "cap.gov",
@@ -2654,7 +2705,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "capital.gov",
@@ -2669,7 +2720,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "capitalgiftshop.gov",
@@ -2684,7 +2735,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "capitol.gov",
@@ -2699,7 +2750,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "capitolgiftshop.gov",
@@ -2714,7 +2765,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "capnhq.gov",
@@ -2729,7 +2780,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "case.gov",
@@ -2744,7 +2795,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "cavc.gov",
@@ -2759,7 +2810,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:33+00:00"
     },
     {
       "domain": "cbca.gov",
@@ -2774,7 +2825,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "cbi-epa.gov",
@@ -2789,7 +2840,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "cbo.gov",
@@ -2804,7 +2855,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "cbonews.gov",
@@ -2819,7 +2870,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "cbp.gov",
@@ -2834,7 +2885,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "ccac.gov",
@@ -2855,7 +2906,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "ccb.gov",
@@ -2891,7 +2942,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:43+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "cdfifund.gov",
@@ -2912,7 +2963,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "cdo.gov",
@@ -2968,7 +3019,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "cecc.gov",
@@ -3024,7 +3075,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "census.gov",
@@ -3039,7 +3090,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "cfa.gov",
@@ -3085,7 +3136,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:34+00:00"
     },
     {
       "domain": "cfius.gov",
@@ -3100,7 +3151,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "cfo.gov",
@@ -3156,7 +3207,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "cfpa.gov",
@@ -3172,11 +3223,6 @@
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "Interactive Regulations",
-          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
-          "portal": "official-site"
-        },
-        {
           "label": "Regulatory Agenda",
           "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
           "portal": "official-site"
@@ -3187,7 +3233,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "cfpb.gov",
@@ -3203,11 +3249,6 @@
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "Interactive Regulations",
-          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
-          "portal": "official-site"
-        },
-        {
           "label": "Regulatory Agenda",
           "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
           "portal": "official-site"
@@ -3218,7 +3259,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "cftc.gov",
@@ -3259,17 +3300,12 @@
           "portal": "official-site"
         },
         {
-          "label": "Public Statements & Remarks: Remarks for December 10, 2026 Meeting of the Financial Stability Oversi",
-          "url": "https://www.cftc.gov/PressRoom/SpeechesTestimony/opaselig16",
-          "portal": "official-site"
-        },
-        {
           "label": "CFTC Regulations",
           "url": "http://www.ecfr.gov/cgi-bin/text-idx?gp=&SID=5dc23cf6b50574003213bb5505efda0e&mc=true&tpl=/ecfrbrowse/Title17/17chapterI.tpl",
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "challenge.gov",
@@ -3279,7 +3315,7 @@
       "organization": "General Services Administration",
       "city": "Washington",
       "state": "DC",
-      "official_url": "https://www.challenge.gov/",
+      "official_url": "https://tts.gsa.gov/challenges/",
       "status": "verified",
       "http_status": 200,
       "portals_detected": [],
@@ -3290,7 +3326,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "chcoc.gov",
@@ -3336,7 +3372,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "childcare.gov",
@@ -3351,7 +3387,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "childreninadversity.gov",
@@ -3366,7 +3402,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:44+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "childstats.gov",
@@ -3381,7 +3417,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:35+00:00"
     },
     {
       "domain": "childwelfare.gov",
@@ -3396,7 +3432,7 @@
       "http_status": 404,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:36+00:00"
     },
     {
       "domain": "chips.gov",
@@ -3417,7 +3453,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:36+00:00"
     },
     {
       "domain": "cia.gov",
@@ -3432,7 +3468,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:36+00:00"
     },
     {
       "domain": "cigie.gov",
@@ -3447,7 +3483,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:36+00:00"
     },
     {
       "domain": "cio.gov",
@@ -3503,7 +3539,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:36+00:00"
     },
     {
       "domain": "citap.gov",
@@ -3518,7 +3554,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:36+00:00"
     },
     {
       "domain": "citizenscience.gov",
@@ -3533,7 +3569,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:36+00:00"
     },
     {
       "domain": "cjis.gov",
@@ -3548,7 +3584,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:36+00:00"
     },
     {
       "domain": "cloud.gov",
@@ -3569,7 +3605,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "cmts.gov",
@@ -3584,7 +3620,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:45+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "cncs.gov",
@@ -3599,7 +3635,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "cns.gov",
@@ -3614,7 +3650,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "code.gov",
@@ -3629,7 +3665,7 @@
       "http_status": 404,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "coffa.gov",
@@ -3685,7 +3721,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "coil.gov",
@@ -3700,7 +3736,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "coldcaserecords.gov",
@@ -3726,7 +3762,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "collegenavigator.gov",
@@ -3736,12 +3772,12 @@
       "organization": "Department of Education",
       "city": "Washington",
       "state": "DC",
-      "official_url": "https://collegenavigator.gov/",
-      "status": "unreachable",
-      "http_status": null,
+      "official_url": "https://nces.ed.gov/collegenavigator/",
+      "status": "reachable_no_civic_links",
+      "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "commerce.gov",
@@ -3756,7 +3792,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "complaintreferralexpress.gov",
@@ -3771,7 +3807,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "compliance.gov",
@@ -3786,7 +3822,7 @@
       "http_status": null,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:37+00:00"
     },
     {
       "domain": "comptrollerofthecurrency.gov",
@@ -3842,7 +3878,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "computersforlearning.gov",
@@ -3857,7 +3893,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "congress.gov",
@@ -3872,7 +3908,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "congressionaldirectory.gov",
@@ -3887,7 +3923,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:46+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "congressionalrecord.gov",
@@ -3902,7 +3938,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "conservation.gov",
@@ -3917,7 +3953,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "consumer.gov",
@@ -3932,7 +3968,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "consumerbureau.gov",
@@ -3948,11 +3984,6 @@
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "Interactive Regulations",
-          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
-          "portal": "official-site"
-        },
-        {
           "label": "Regulatory Agenda",
           "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
           "portal": "official-site"
@@ -3963,7 +3994,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "consumerfinance.gov",
@@ -3979,11 +4010,6 @@
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "Interactive Regulations",
-          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
-          "portal": "official-site"
-        },
-        {
           "label": "Regulatory Agenda",
           "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
           "portal": "official-site"
@@ -3994,7 +4020,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "consumerfinancial.gov",
@@ -4010,11 +4036,6 @@
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "Interactive Regulations",
-          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
-          "portal": "official-site"
-        },
-        {
           "label": "Regulatory Agenda",
           "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
           "portal": "official-site"
@@ -4025,7 +4046,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "consumerfinancialprotectionbureau.gov",
@@ -4041,11 +4062,6 @@
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "Interactive Regulations",
-          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
-          "portal": "official-site"
-        },
-        {
           "label": "Regulatory Agenda",
           "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
           "portal": "official-site"
@@ -4056,7 +4072,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "consumerprotectionbureau.gov",
@@ -4072,11 +4088,6 @@
       "portals_detected": [],
       "civic_links": [
         {
-          "label": "Interactive Regulations",
-          "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
-          "portal": "official-site"
-        },
-        {
           "label": "Regulatory Agenda",
           "url": "https://www.consumerfinance.gov/rules-policy/regulatory-agenda/",
           "portal": "official-site"
@@ -4087,7 +4098,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "consumersentinel.gov",
@@ -4102,7 +4113,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "consumidor.gov",
@@ -4117,7 +4128,7 @@
       "http_status": 403,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "contractdirectory.gov",
@@ -4132,7 +4143,7 @@
       "http_status": 200,
       "portals_detected": [],
       "civic_links": [],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "copyright.gov",
@@ -4163,7 +4174,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "copyrightclaimsboard.gov",
@@ -4199,7 +4210,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:47+00:00"
+      "verified_at": "2026-12-27T06:29:38+00:00"
     },
     {
       "domain": "coronavirus.gov",
@@ -4235,7 +4246,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:48+00:00"
+      "verified_at": "2026-12-27T06:29:39+00:00"
     },
     {
       "domain": "councils.gov",
@@ -4291,7 +4302,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:48+00:00"
+      "verified_at": "2026-12-27T06:29:39+00:00"
     },
     {
       "domain": "covid.gov",
@@ -4327,43 +4338,7 @@
           "portal": "official-site"
         }
       ],
-      "verified_at": "2026-12-20T06:27:48+00:00"
-    },
-    {
-      "domain": "covidtest.gov",
-      "is_strict_gov": true,
-      "level": "Federal",
-      "domain_type": "Federal - Executive",
-      "organization": "Executive Office of the President",
-      "city": "Washington",
-      "state": "DC",
-      "official_url": "https://www.whitehouse.gov/lab-leak-true-origins-of-covid-19/",
-      "status": "verified",
-      "http_status": 200,
-      "portals_detected": [],
-      "civic_links": [
-        {
-          "label": "Office of Management and Budget",
-          "url": "https://www.whitehouse.gov/omb",
-          "portal": "official-site"
-        },
-        {
-          "label": "Council of Economic Advisors",
-          "url": "https://www.whitehouse.gov/cea",
-          "portal": "official-site"
-        },
-        {
-          "label": "Council on Environmental Quality",
-          "url": "https://www.whitehouse.gov/ceq",
-          "portal": "official-site"
-        },
-        {
-          "label": "Council on Sports, Fitness, and Nutrition",
-          "url": "https://www.whitehouse.gov/presidents-sports-council/",
-          "portal": "official-site"
-        }
-      ],
-      "verified_at": "2026-12-20T06:27:48+00:00"
+      "verified_at": "2026-12-27T06:29:39+00:00"
     }
   ]
 }
